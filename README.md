@@ -17,3 +17,10 @@ On 2026-11-11, both Google and Cloudflare public DNS returned `127.0.0.1`
 for `clustrmaps.com`, and HTTPS connections failed. The old widget has been
 replaced with MapMyVisitors. Statistics belong to the new provider; the old
 ClustrMaps history has not been migrated.
+
+The working widget identifier comes from the owner dashboard’s Customize
+page (`/profile/1c9ez/widget/customize`). On 2026-11-11, its identifier was
+verified against the globe data endpoint, which returned valid JSONP for
+profile `1c9ez`. The separate Globe Code page generated a different, invalid
+identifier: its data request returned HTML and the map image endpoint showed
+“Incorrect map code”. Preserve the verified identifier when updating the embed.
