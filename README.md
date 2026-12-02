@@ -1,6 +1,23 @@
-# tonyckc.github.io
+# Kecheng Chen’s academic homepage
 
-GitHub Pages publishes the root of the `tonyckc-patch-56` branch.
+Static HTML and CSS for <https://tonyckc.github.io/>. The layout follows the compact academic style of [Shiqi Wang’s homepage](https://www.cs.cityu.edu.hk/~shiqwang/).
+
+- `index.html`: biography, publications, academic services, honors, and contact details.
+- `css/academic.css`: responsive layout and typography.
+- `images/`: existing portrait and publication figures.
+- `js/visitor-map.js`: existing visitor-map loading and fallback behavior.
+
+No build step or package installation is required. Preview from the repository root:
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Open <http://127.0.0.1:8000/>. Main content and links work without JavaScript.
+
+GitHub Pages currently publishes the repository root on `tonyckc-patch-56`, not `main`. Preserve this source unless deliberately changing the Pages configuration. Older assets are retained to avoid breaking existing public URLs.
+
+## Visitor map maintenance
 
 The visitor globe uses the owner's MapMyVisitors embed code in `index.html`
 (`mmvst_globe`). Keep this ID unchanged: the provider uses it to insert its

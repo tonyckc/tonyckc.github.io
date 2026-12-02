@@ -1,533 +1,239 @@
-
+<!doctype html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kecheng Chen</title>
-  <script async="" src="./JS_CSS_Files/analytics.js"></script>
-  <script src="./JS_CSS_Files/jquery-1.11.2.min.js"></script>
-  <script src="./JS_CSS_Files/bootstrap.min.js"></script>
-  <link href="./JS_CSS_Files/bootstrap.min.css" rel="stylesheet">
-  <link href="./JS_CSS_Files/css" rel="stylesheet" type="text/css">
-  <style>
-    body {
-      font-family: 'sans-serif';
-      font-size: 16px;
-      background-color: #ffffff;
-      color: #4F6071;
-    }
-    * 添加新的样式 */
-    .highlight-blue {
-        color: #0066cc;  /* 蓝色 */
-        font-weight: bold;
-    }
-    .color1 {
-      background-color: #CCC;
-    }
-
-    #header {
-      width: 100%;
-      height: 360px;
-      /*background-color: #F0EAD6*/
-      background-color: #ffffff;
-    }
-
-    #header-inner {
-      position: absolute;
-      width: 70%;
-      left: 30%;
-      top: 150px;
-    }
-
-    .img-me {
-      border: 10px solid white;
-      float: left;
-      height: 160px;
-    }
-
-    .header-text {
-      margin-top: 60px;
-      margin-left: 220px;
-    }
-
-    .header-text-name {
-      font-weight: bold;
-      font-size: 40px;
-    }
-
-    .header-text-email {
-      font-size: 20px;
-      font-style: italic;
-    }
-
-    .header-text-cv {
-      margin-left: 50px;
-      font-size: 20px;
-      font-style: italic;
-    }
-
-    .header-text-desc {
-      font-size: 20px;
-    }
-
-    #contact-info {
-      position: absolute;
-      left: 80%;
-      width: 20%;
-      top: 360px;
-      height: 100px;
-      background-color: #EEE;
-    }
-
-    .vspace {
-      margin-bottom: 20px;
-    }
-    
-    .row {
-      margin-bottom: 15px;
-      margin-left: 0;
-    }
-    
-    .vspace-top {
-      margin-top: 30px;
-    }
-
-    .paper-title {
-      
-      margin-left: 0;
-      font-size: 18px;
-      font-weight: bold;
-    }
-
-    .paper-authors {
-      
-      margin-left: 0;
-      font-style: italic;
-    }
-
-    .paper-link {
-      margin-left: 0;
-    }
-
-    .paper-detail {
-      margin-left: 0;
-    }
-
-    .competition-title {
-      margin-left: 0;
-      font-size: 18px;
-      font-weight: bold;
-    }
-
-    .competition-authors {
-      margin-left: 0;
-      font-style: italic;
-    }
-
-    .competition-link {
-      margin-left: 0;
-    }
-
-    .competition-detail {
-      margin-left: 0;
-    }
-
-    .school-image {
-      width: 100px;
-    }
-
-    .dual-school-image {
-      width: 150px;
-    }
-
-    .school-name {
-      font-size: 20px;
-    }
-
-    .school-time {
-      font-style: italic;
-    }
-
-    .school-detail {}
-
-    .project-image {
-      width: 300px;
-      /* margin-right: 8em; */
-    }
-
-    .medal-image {
-      height: 300px;
-    }
-
-    .project-name {
-      margin-left: 120px;
-      font-size: 20px;
-      font-weight: bold;
-    }
-
-    .project-detail {
-      margin-left: 120px;
-    }
-  </style>
-  <script>
-    (function (i, s, o, g, r, a, m) {
-      i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
-        (i[r].q = i[r].q || []).push(arguments)
-      }, i[r].l = 1 * new Date(); a = s.createElement(o),
-        m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
-    })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
-    ga('create', 'UA-50623594-1', 'auto');
-    ga('send', 'pageview');
-  </script>
+  <meta name="description" content="Kecheng Chen, AI Researcher at Huawei Hong Kong Research Center. Research in large language models, transfer learning, image compression, and AI for healthcare.">
+  <link rel="canonical" href="https://tonyckc.github.io/">
+  <meta property="og:title" content="Kecheng Chen">
+  <meta property="og:description" content="AI Researcher · Large language models, transfer learning, and AI for healthcare.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tonyckc.github.io/">
+  <meta property="og:image" content="https://tonyckc.github.io/images/mememe.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/academic.css">
 </head>
-
-
- <body data-gr-c-s-loaded="true">
-  <div id="header">
-    <div id="header-inner">
-      <img src="./images/mememe.jpg" class="img-thumbnail img-me">
-      
-      <div class="header-text">
-        <div class="header-text-name">
-          Kecheng Chen
-        </div>
-        <div class="header-text-email">
-          cs.ckc96 [at] gmail.com (preferred) / ck.ee [at] my.cityu.edu.hk
-        </div>
-        <div>
-          
-          <a href="https://scholar.google.com/citations?user=xE3hzToAAAAJ&hl=en">[Google Scholar]</a>
-          <a href="https://github.com/tonyckc">[Github]</a> 
-          <a href="https://drive.google.com/file/d/1SDrQDAqF2XELG8pt5ZkBk3VPcflKdNKS/view?usp=sharing">[CV]</a>
-       
+<body>
+  <a class="skip-link" href="#biography">Skip to content</a>
+  <main id="layout-content">
+    <header class="profile">
+      <h1>Kecheng Chen</h1>
+      <div class="profile-intro">
+        <img class="portrait" src="images/mememe.jpg" alt="Kecheng Chen" width="132" height="132" fetchpriority="high">
+        <div class="profile-details">
+          <p>AI Researcher<br>Celia Team<br>Huawei Hong Kong Research Center</p>
+          <p class="research-summary">Research interests: <strong>Large Language Models, Transfer Learning, and AI for Healthcare</strong></p>
+          <p>Email: <a href="mailto:cs.ckc96@gmail.com">cs.ckc96@gmail.com</a> (preferred)<br>
+            <a href="mailto:ck.ee@my.cityu.edu.hk">ck.ee@my.cityu.edu.hk</a></p>
+          <nav class="profile-links" aria-label="Academic profiles">
+            <a href="https://scholar.google.com/citations?user=xE3hzToAAAAJ&amp;hl=en">[Google Scholar]</a>
+            <a href="https://github.com/tonyckc">[GitHub]</a>
+            <a href="https://drive.google.com/file/d/1SDrQDAqF2XELG8pt5ZkBk3VPcflKdNKS/view?usp=sharing">[CV]</a>
+          </nav>
         </div>
       </div>
-    </div>
-  </div>
+    </header>
 
-  <div class="container">
-    <div class="col-md-11 col-md-offset-1">
-      <div class="row">
-        <h2>Biography</h2>
-        <div class="vspace">
-         I am an AI Researcher at Celia team, Huawei Hong Kong Research Center. I receive my PhD at the Department of Electrical Engineering in 2026, City University of Hong Kong, co-supervised by <a href="https://scholars.cityu.edu.hk/en/persons/hong-yan(e4dbdba0-cead-46cb-b7e2-ed86fd3cec9b).html" target="_blank"> Prof. Yan Hong </a> and <a href="https://hlli1991.github.io/" target="_blank"> Dr. Li Haoliang. </a>
-          
-          
-        
-		
+    <section id="biography" aria-labelledby="biography-heading">
+      <h2 id="biography-heading">Biography</h2>
+      <p>I am an AI Researcher with the Celia team at Huawei Hong Kong Research Center. I received my Ph.D. from the Department of Electrical Engineering at City University of Hong Kong in 2026, co-supervised by <a href="https://scholars.cityu.edu.hk/en/persons/hong-yan(e4dbdba0-cead-46cb-b7e2-ed86fd3cec9b).html">Prof. Hong Yan</a> and <a href="https://hlli1991.github.io/">Dr. Haoliang Li</a>.</p>
+      <p>My current research focuses on:</p>
+      <ul class="research-interests">
+        <li><strong>Transfer learning:</strong> domain adaptation, domain generalization, and test-time adaptation.</li>
+        <li><strong>AI for healthcare:</strong> transferable, reliable, and robust AI applications.</li>
+        <li><strong>Large language models and diffusion language models:</strong> post-training and inference acceleration.</li>
+      </ul>
+    </section>
 
-        <div class="vspace">
-          I'm currently working on: <br>
-          (1) Transfer Learning (Domain Adaptation/Generalization/Test-time Adaptation)<br>
-          (2) AI for Healthcare, focusing on Transferable, Reliable, and Robust AI applications<br>
-          (3) LLM and diffusion LLM including post-training and inference acceleration<br>
-          
-        </div>
-        
+    <section id="publications" aria-labelledby="publications-heading">
+      <h2 id="publications-heading">Representative Publications</h2>
+      <p><a href="https://scholar.google.com/citations?user=xE3hzToAAAAJ&amp;hl=en">[Google Scholar]</a></p>
+      <p class="publication-note"><strong>Note:</strong> * Corresponding author; # Equal contribution. My name is shown in bold.</p>
+      <h3>Large Language Models &amp; Efficient Inference</h3>
+      <div class="publication-list">
+        <article class="publication">
+          <div class="publication-body">
+            <h4><a href="https://arxiv.org/abs/2610.06011">D-Loop: Looped Diffusion Drafting for Speculative Decoding</a></h4>
+            <p><strong>Kecheng Chen</strong>, Yuyang He, Cheng Gong, Hui Liu, Guoping Long, Jiajun Li, Shi Wu, Suiyun Zhang, Haoliang Li, Ziru Liu, Rui Liu</p>
+            <p class="publication-venue">Preprint 2026</p>
+            <p class="publication-links"><a href="https://arxiv.org/abs/2610.06011">[arXiv]</a> <a href="https://arxiv.org/pdf/2610.06011">[PDF]</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <div class="publication-body">
+            <h4><a href="https://arxiv.org/abs/2508.01782/">Joint Lossless Compression and Steganography for Medical Images via Large Language Models</a></h4>
+            <p>Pengcheng Zheng, Xiaorong Pu<sup>*</sup>, <strong>Kecheng Chen</strong><sup>*</sup>, Jiaxin Huang, Meng Yang, Bai Feng, Yazhou Ren, Jianan Jiang, Chaoning Zhang, Yang Yang, Heng Tao Shen</p>
+            <p class="publication-venue">IEEE TMM 2026</p>
+            <p class="publication-links"><a href="https://arxiv.org/abs/2508.01782/">[Paper]</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <div class="publication-body">
+            <h4><a href="https://tonyckc.github.io/TABOM-web/">Self-Distilled Trajectory-Aware Boltzmann Modeling: Bridging the Training-Inference Discrepancy in Diffusion Language Models</a></h4>
+            <p><strong>Kecheng Chen</strong>, Ziru Liu, Xijia Tao, Hui Liu, Yibing Liu, Xinyu Fu, Shi Wu, Suiyun Zhang, Dandan Tu, Lingpeng Kong, Rui Liu, and Haoliang Li</p>
+            <p class="publication-venue">Preprint 2026</p>
+            <p class="publication-links"><a href="https://tonyckc.github.io/TABOM-web/">[Project page]</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <div class="publication-body">
+            <h4><a href="https://tonyckc.github.io/CCD-DLM-Project/">Beyond Confidence: Adaptive and Coherent Decoding for Diffusion Language Models</a></h4>
+            <p><strong>Kecheng Chen</strong>, Ziru Liu, Xijia Tao, Hui Liu, Xinyu Fu, Suiyun Zhang, Dandan Tu, Lingpeng Kong, Rui Liu, Haoliang Li</p>
+            <p class="publication-venue">ICML 2026</p>
+            <p class="publication-links"><a href="https://tonyckc.github.io/CCD-DLM-Project/">[Project page]</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <a class="publication-figure" href="https://tonyckc.github.io/P2LLM/"><img src="images/lossless_compression.PNG" width="2197" height="600" alt="Overview of Large Language Models for Lossless Image Compression: Next-Pixel Prediction in Language Space is All You Need" loading="lazy" decoding="async"></a>
+          <div class="publication-body">
+            <h4><a href="https://tonyckc.github.io/P2LLM/">Large Language Models for Lossless Image Compression: Next-Pixel Prediction in Language Space is All You Need</a></h4>
+            <p><strong>Kecheng Chen</strong>, Pingping Zhang, Hui Liu, Jie Liu, Yibing Liu, Jiaxin Huang, Shiqi Wang, Hong Yan, Haoliang Li</p>
+            <p class="publication-venue">NeurIPS 2025</p>
+            <p class="publication-links"><a href="https://tonyckc.github.io/P2LLM/">[Project page]</a></p>
+          </div>
+        </article>
       </div>
+      <h3>Transfer Learning &amp; AI for Healthcare</h3>
+      <div class="publication-list">
+        <article class="publication">
+          <div class="publication-body">
+            <h4><a href="https://ieeexplore.ieee.org/document/11201882">DP-TTA: Test-time Adaptation for Transient Electromagnetic Signal Denoising via Dictionary-driven Prior Regularization</a></h4>
+            <p>Meng Yang, <strong>Kecheng Chen</strong><sup>#</sup>, Wei Luo, Xianjie Chen, Yong Jia, Fanqiang Lin</p>
+            <p class="publication-venue">IEEE TGRS 2025</p>
+            <p class="publication-links"><a href="https://ieeexplore.ieee.org/document/11201882">[Paper]</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <div class="publication-body">
+            <h4><a href="https://arxiv.org/pdf/2504.11286">Lightweight Medical Image Restoration via Integrating Reliable Lesion-Semantic Driven Prior</a></h4>
+            <p>Pengcheng Zheng, <strong>Kecheng Chen</strong><sup>*</sup>, Jiaxin Huang, Bohao Chen, Ju Liu, Yazhou Ren, Xiaorong Pu</p>
+            <p class="publication-venue">ACM-MM 2025</p>
+            <p class="publication-links"><a href="https://arxiv.org/pdf/2504.11286">[Paper]</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <div class="publication-body">
+            <h4><a href="https://tonyckc.github.io/Test-time-Adaptation-for-Foundation-Medical-Segmentation-Model-Without-Parametric-Updates/">Test-time Adaptation for Foundation Medical Segmentation Model without Parametric Updates</a></h4>
+            <p><strong>Kecheng Chen</strong>, Xinyu Luo, Tiexin Qin, Jie Liu, Hui Liu, Victor Ho Fun Lee, Hong Yan, Haoliang Li</p>
+            <p class="publication-venue">ICCV <span class="recognition">(Highlight Paper, Top 2.3%)</span> 2025</p>
+            <p class="publication-links"><a href="https://tonyckc.github.io/Test-time-Adaptation-for-Foundation-Medical-Segmentation-Model-Without-Parametric-Updates/">[Project page]</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <a class="publication-figure" href="https://tonyckc.github.io/TTA-IC-DR/"><img src="images/TTA_compression.PNG" width="1510" height="670" alt="Overview of Test-time Adaptation for Image Compression with Distribution Regularization" loading="lazy" decoding="async"></a>
+          <div class="publication-body">
+            <h4><a href="https://tonyckc.github.io/TTA-IC-DR/">Test-time Adaptation for Image Compression with Distribution Regularization</a></h4>
+            <p><strong>Kecheng Chen</strong>, Pingping Zhang, Tiexin Qin, Shiqi Wang, Hong Yan, Haoliang Li</p>
+            <p class="publication-venue">ICLR 2025</p>
+            <p class="publication-links"><a href="https://tonyckc.github.io/TTA-IC-DR/">[Project page]</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <div class="publication-body">
+            <h4><a href="https://tonyckc.github.io/SDDG/">Domain Generalization with Small Data</a></h4>
+            <p><strong>Kecheng Chen</strong>, Elena Gal, Hong Yan and Haoliang Li</p>
+            <p class="publication-venue">IJCV 2024</p>
+            <p class="publication-links"><a href="https://tonyckc.github.io/SDDG/">[Project page]</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <a class="publication-figure" href="https://tonyckc.github.io/UDA-BUA/"><img src="images/tnnls.PNG" width="2366" height="830" alt="Overview of Unsupervised Domain Adaptation for Low-dose CT Reconstruction via Bayesian Uncertainty Alignment" loading="lazy" decoding="async"></a>
+          <div class="publication-body">
+            <h4><a href="https://tonyckc.github.io/UDA-BUA/">Unsupervised Domain Adaptation for Low-dose CT Reconstruction via Bayesian Uncertainty Alignment</a></h4>
+            <p><strong>Kecheng Chen</strong>, Jie Liu, Renjie Wan, Victor Ho-Fun Lee, Varut Vardhanabhuti, Hong Yan, and Haoliang Li</p>
+            <p class="publication-venue">IEEE TNNLS 2024</p>
+            <p class="publication-links"><a href="https://tonyckc.github.io/UDA-BUA/">[Project page]</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <a class="publication-figure" href="https://tonyckc.github.io/WT-PSE/"><img src="images/WT-PSE.PNG" width="2565" height="914" alt="Overview of Learning Robust Shape Regularization for Generalizable Medical Image Segmentation" loading="lazy" decoding="async"></a>
+          <div class="publication-body">
+            <h4><a href="https://tonyckc.github.io/WT-PSE/">Learning Robust Shape Regularization for Generalizable Medical Image Segmentation</a></h4>
+            <p><strong>Kecheng Chen</strong>, Tiexin Qin, Victor Ho-Fun Lee, Hong Yan, and Haoliang Li</p>
+            <p class="publication-venue">IEEE TMI 2024</p>
+            <p class="publication-links"><a href="https://tonyckc.github.io/WT-PSE/">[Project page]</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <a class="publication-figure" href="https://github.com/tonyckc/TEMDnet_demo/"><img src="images/publications/temdnet.jpg" width="1808" height="1276" alt="Overview of TEMDnet: A Novel Deep Denoising Network for Transient Electromagnetic Signal With Signal-to-Image Transformation" loading="lazy" decoding="async"></a>
+          <div class="publication-body">
+            <h4><a href="https://github.com/tonyckc/TEMDnet_demo/">TEMDnet: A Novel Deep Denoising Network for Transient Electromagnetic Signal With Signal-to-Image Transformation</a></h4>
+            <p><strong>Kecheng Chen</strong>, Xiaorong Pu, Yazhou Ren, Hang Qiu, Fanqiang Lin, and Saiming Zhang</p>
+            <p class="publication-venue">IEEE TGRS 2022 · <span class="recognition">ESI Highly Cited Paper</span></p>
+            <p class="publication-links"><a href="https://github.com/tonyckc/TEMDnet_demo/">[Code]</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <a class="publication-figure" href="https://github.com/tonyckc/TEM-NLnet_demo/"><img src="images/temnlnet.png" width="2214" height="1094" alt="Overview of TEM-NLnet: A Deep Denoising Network for Transient Electromagnetic Signal With Noise Learning" loading="lazy" decoding="async"></a>
+          <div class="publication-body">
+            <h4><a href="https://github.com/tonyckc/TEM-NLnet_demo/">TEM-NLnet: A Deep Denoising Network for Transient Electromagnetic Signal With Noise Learning</a></h4>
+            <p>Mingyue Wang, Fanqiang Lin, <strong>Kecheng Chen</strong><sup>#</sup>, Wei Luo, and Sunyuan Qiang;</p>
+            <p class="publication-venue">IEEE TGRS 2022</p>
+            <p class="publication-links"><a href="https://github.com/tonyckc/TEM-NLnet_demo/">[Code]</a></p>
+          </div>
+        </article>
+        <article class="publication">
+          <div class="publication-figure"><img src="images/publications/lidnet.jpg" width="2208" height="1044" alt="Overview of Lesion-Inspired Denoising Network: Connecting Medical Image Denoising and Lesion Detection" loading="lazy" decoding="async"></div>
+          <div class="publication-body">
+            <h4>Lesion-Inspired Denoising Network: Connecting Medical Image Denoising and Lesion Detection</h4>
+            <p><strong>Kecheng Chen</strong>, Kun Long, Jiayu Sun, Yazhou Ren, and Xiaorong Pu</p>
+            <p class="publication-venue">ACM-MM 2021</p>
 
-      <div class="row">
-        <h2>Recent Works and Selected Publications</h2>
-        <div class="row">
-                <div class="paper-title">
-                   <a>
-                 	*: Correponsding Author, # Equal Contribution
-                  </a>
-                </div>
-              </div>
-
-
-
-
-        <div class="row">
-          <div class="paper-title">
-            <a href="https://arxiv.org/abs/2610.06011" target="_blank" rel="noopener noreferrer">D-Loop: Looped Diffusion Drafting for Speculative Decoding</a>
           </div>
-          <div class="paper-authors">
-            <b>Kecheng Chen</b>, Yuyang He, Cheng Gong, Hui Liu, Guoping Long, Jiajun Li, Shi Wu, Suiyun Zhang, Haoliang Li, Ziru Liu, Rui Liu
-          </div>
-          <div class="paper-detail">
-            <b> Preprint </b> 2026 / <a href="https://arxiv.org/abs/2610.06011" target="_blank" rel="noopener noreferrer">arXiv</a> / <a href="https://arxiv.org/pdf/2610.06011" target="_blank" rel="noopener noreferrer">PDF</a>
-          </div>
-        </div>
-
-		   <div class="row">
-                <div class="paper-title">
-                   <a>
-                 	
-	
-Joint Lossless Compression and Steganography for Medical Images via Large Language Models
-                  </a>
-                </div>
-                <div class="paper-authors">
-                 Pengcheng Zheng, Xiaorong Pu*,<b> Kecheng Chen* </b>, Jiaxin Huang, Meng Yang, Bai Feng, Yazhou Ren, Jianan Jiang, Chaoning Zhang, Yang Yang, Heng Tao Shen
-                </div>
-                <div class="paper-detail">
-                  <b> IEEE TMM </b> 2026  / <a href="https://arxiv.org/abs/2508.01782/" target="_blank"> Project Page with Paper and Code </a>
-                </div>
-              </div>
-
-		  
-		   <div class="row">
-                <div class="paper-title">
-                   <a>
-                 	
-	
-Self-Distilled Trajectory-Aware Boltzmann Modeling: Bridging the Training-Inference Discrepancy in Diffusion Language Models
-                  </a>
-                </div>
-                <div class="paper-authors">
-                 <b>Kecheng Chen</b>, Ziru Liu, Xijia Tao, Hui Liu, Yibing Liu, Xinyu Fu, Shi Wu, Suiyun Zhang, Dandan Tu, Lingpeng Kong, Rui Liu, and Haoliang Li
-                </div>
-                <div class="paper-detail">
-                  <b> Preprint </b> 2026  / <a href="https://tonyckc.github.io/TABOM-web/" target="_blank"> Project Page with Paper and Code </a>
-                </div>
-              </div>
-
-		  
- <div class="row">
-                <div class="paper-title">
-                   <a>
-                 	
-	
-Beyond Confidence: Adaptive and Coherent Decoding for Diffusion Language Models
-                  </a>
-                </div>
-                <div class="paper-authors">
-                 <b>Kecheng Chen</b>, Ziru Liu, Xijia Tao, Hui Liu, Xinyu Fu, Suiyun Zhang, Dandan Tu, Lingpeng Kong, Rui Liu, Haoliang Li
-                </div>
-                <div class="paper-detail">
-                  <b> ICML </b> 2026  / <a href="https://tonyckc.github.io/CCD-DLM-Project/" target="_blank"> Project Page with Paper and Code </a>
-                </div>
-              </div>
-
-		  
-		  <div class="row">
-                <div class="paper-title">
-                   <a>
-                 	
-	
-DP-TTA: Test-time Adaptation for Transient Electromagnetic Signal Denoising via Dictionary-driven Prior Regularization
-                  </a>
-                </div>
-                <div class="paper-authors">
-                  Meng Yang, <b>  Kecheng Chen#</b>, Wei Luo, Xianjie Chen,  Yong Jia,  Fanqiang Lin
-                </div>
-                <div class="paper-detail">
-                  <b> IEEE TGRS </b> 2025  / <a href="https://ieeexplore.ieee.org/document/11201882" target="_blank"> Project Page with Paper and Code </a>
-                </div>
-              </div>
-		  
-
-        <div class="row">
-                <div class="paper-title">
-                   <a>
-                 	
-	
-Large Language Models for Lossless Image Compression: Next-Pixel Prediction in Language Space is All You Need
-                  </a>
-                </div>
-                <div class="paper-authors">
-                  <b> Kecheng Chen </b>, Pingping Zhang, Hui Liu, Jie Liu, Yibing Liu, Jiaxin Huang, Shiqi Wang, Hong Yan, Haoliang Li
-                </div>
-                <div class="paper-detail">
-                  <b> NeurIPS </b> 2025  / <a href="https://tonyckc.github.io/P2LLM/" target="_blank"> Project Page with Paper and Code </a>
-                </div>
-              </div>
-      <div class="row">
-                <div class="paper-title">
-                   <a>
-                 	
-Lightweight Medical Image Restoration via Integrating Reliable Lesion-Semantic Driven Prior
-                  </a>
-                </div>
-                <div class="paper-authors">
-                  Pengcheng Zheng,  <b> Kecheng Chen*</b>, Jiaxin Huang, Bohao Chen, Ju Liu, Yazhou Ren, Xiaorong Pu
-                </div>
-                <div class="paper-detail">
-                  <b> ACM-MM </b> 2025  / <a href="https://arxiv.org/pdf/2504.11286" target="_blank"> Project Page with Paper and Code </a>
-                </div>
-              </div>
-
-      <div class="row">
-                <div class="paper-title">
-                   <a>
-                  Test-time Adaptation for Foundation Medical Segmentation Model without Parametric Updates
-                  </a>
-                </div>
-                <div class="paper-authors">
-                  <b>Kecheng Chen,</b> Xinyu Luo, Tiexin Qin, Jie Liu, Hui Liu, Victor Ho Fun Lee, Hong Yan, Haoliang Li
-                </div>
-                <div class="paper-detail">
-                  <b> ICCV  <b style="color: red;"> (Highlight Paper, TOP 2.3%) </b> </b> 2025  / <a href="https://tonyckc.github.io/Test-time-Adaptation-for-Foundation-Medical-Segmentation-Model-Without-Parametric-Updates/" target="_blank"> Project Page with Paper and Code </a>
-                </div>
-              </div>
-    <div class="row">
-      
-                <div class="paper-title">
-                  <a>
-                  Test-time Adaptation for Image Compression with Distribution Regularization
-                  </a>
-                </div>
-                <div class="paper-authors">
-                  <b>Kecheng Chen,</b> Pingping Zhang, Tiexin Qin, Shiqi Wang, Hong Yan, Haoliang Li
-                </div>
-                <div class="paper-detail">
-                  <b> ICLR </b> 2025  / <a href="https://tonyckc.github.io/TTA-IC-DR/" target="_blank"> Project Page with Paper and Code </a>
-                </div>
-              </div>
-    <div class="row">
-         
-          <div class="paper-title">
-            <a>
-            Domain Generalization with Small Data
-            </a>
-          </div>
-          <div class="paper-authors">
-            <b>Kecheng Chen</b>, Elena Gal, Hong Yan and Haoliang Li
-          </div>
-          <div class="paper-detail">
-            <b>  IJCV </b> 2024  / <a href="https://tonyckc.github.io/SDDG/" target="_blank"> Project Page with Paper and Code </a>
-          </div>
-        </div>
-        
-      <div class="row">
-              
-                <div class="paper-title">
-                  <a>
-                  Unsupervised Domain Adaptation for Low-dose CT Reconstruction via Bayesian Uncertainty Alignment
-                  </a>
-                </div>
-                <div class="paper-authors">
-                  <b>Kecheng Chen,</b> Jie Liu, Renjie Wan, Victor Ho-Fun Lee, Varut Vardhanabhuti, Hong Yan, and Haoliang Li
-                </div>
-                <div class="paper-detail">
-                  <b>  IEEE TNNLS </b> 2024  / <a href="https://tonyckc.github.io/UDA-BUA/" target="_blank"> Project Page with Paper and Code </a>
-                </div>
-              </div>
-        
-        
-      <div class="row">
-              
-                <div class="paper-title">
-                  <a>
-                  Learning Robust Shape Regularization for Generalizable Medical Image Segmentation
-                  </a>
-                </div>
-                <div class="paper-authors">
-                  <b>Kecheng Chen,</b> Tiexin Qin, Victor Ho-Fun Lee, Hong Yan, and Haoliang Li
-                </div>
-                <div class="paper-detail">
-                   <b>  IEEE TMI </b> 2024  / <a href="https://tonyckc.github.io/WT-PSE/" target="_blank"> Project Page with Paper and Code </a>
-                </div>
-              </div>
-        
-        <div class="row vspace-top">
-        
-          <div class="paper-title">
-            <a>
-              TEMDnet: A Novel Deep Denoising Network for Transient Electromagnetic Signal With Signal-to-Image Transformation
-            </a>
-          </div>
-          <div class="paper-authors">
-            <b>Kecheng Chen</b>, Xiaorong Pu, Yazhou Ren, Hang Qiu, Fanqiang Lin, and Saiming Zhang
-          </div>
-          <div class="paper-detail">
-            <b>  IEEE TGRS </b> 2022   / 
-    <b style="color: red;"> ESI Highly Cited Paper</b>  / <a href="https://github.com/tonyckc/TEMDnet_demo/" target="_blank"> Project Page with Paper and Code </a>
-          </div>
-        </div>
-    
-        <div class="row">
-         
-          <div class="paper-title">
-            <a>
-            TEM-NLnet: A Deep Denoising Network for Transient Electromagnetic Signal With Noise Learning
-            </a>
-          </div>
-          <div class="paper-authors">
-             Mingyue Wang, Fanqiang Lin, <b> Kecheng Chen#</b>, Wei Luo, and Sunyuan Qiang; 
-          </div>
-          <div class="paper-detail">
-           <b>  IEEE TGRS </b> 2022 / <a href="https://github.com/tonyckc/TEM-NLnet_demo/" target="_blank"> Project Page with Paper and Code </a>
-          </div>
-        </div>
-
-		<div class="row vspace-top">
-          
-          <div class="paper-title">
-            <a>
-            Lesion-Inspired Denoising Network: Connecting Medical Image Denoising and Lesion Detection
-            </a>
-          </div>
-          <div class="paper-authors">
-            <b>Kecheng Chen</b>, Kun Long, Jiayu Sun, Yazhou Ren, and Xiaorong Pu
-          </div>
-          <div class="paper-detail">
-            <b>  ACM-MM </b> 2021 
-          </div>
-        </div>
-		  
-      
+        </article>
       </div>
+    </section>
 
+    <section id="academic-services" aria-labelledby="services-heading">
+      <h2 id="services-heading">Academic Services</h2>
+      <h3>Journal Reviewer</h3>
+      <ul>
+        <li>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</li>
+        <li>IEEE Transactions on Image Processing (TIP)</li>
+        <li>IEEE Transactions on Multimedia (TMM)</li>
+        <li>IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</li>
+      </ul>
+      <h3>Conference Reviewer</h3>
+      <ul>
+        <li>International Conference on Machine Learning (ICML)</li>
+        <li>International Conference on Learning Representations (ICLR)</li>
+        <li>Conference on Neural Information Processing Systems (NeurIPS)</li>
+        <li>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</li>
+        <li>IEEE/CVF International Conference on Computer Vision (ICCV)</li>
+        <li>European Conference on Computer Vision (ECCV)</li>
+        <li>ACM International Conference on Multimedia (ACM MM)</li>
+      </ul>
+    </section>
 
-      <div class="row">
-        <br>
-        <h2>AI Competitions</h2>
-        <br>
+    <section id="honors" aria-labelledby="honors-heading">
+      <h2 id="honors-heading">Selected Honors</h2>
+      <ul>
+        <li><strong>1st Place</strong>, Challenge for the Quality Optimization of Low-dose CT Images, <a href="https://www.en.scse.uestc.edu.cn/info/1010/1695.htm">ISICDM 2020</a>. First author of the winning team’s work.</li>
+      </ul>
+    </section>
 
-        <div class="row">
-          <div class="col-xs-3 text-center">
-            
-          </div>
-          <br><br>
-          <div class="paper-title">
-            <a href="https://www.en.scse.uestc.edu.cn/info/1010/1695.htm" target="_blank">
-           The Fourth International Symposium on Image Computing and Digital Medicine (ISICDM 2020)  
-            </a>
-          </div>
-          <div class="paper-authors">
-          Challege for The Quality Optimization for Low-dose CT Image
-          </div>
-          <div class="paper-detail">
-          Our team won the <b> 1st </b> place and I am as the <b> first author</b>.</b>
-          </div>
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Information</h2>
+      <ul>
+        <li>Email: <a href="mailto:cs.ckc96@gmail.com">cs.ckc96@gmail.com</a> (preferred)</li>
+        <li>University email: <a href="mailto:ck.ee@my.cityu.edu.hk">ck.ee@my.cityu.edu.hk</a></li>
+      </ul>
+      <div id="visitor-map" aria-label="Visitor map">
+        <p id="visitor-map-status" role="status">Visitor map is currently unavailable.</p>
+        <div id="visitor-map-widget" style="width: 251px; max-width: 100%; opacity: 0;" inert>
+          <script src="js/visitor-map.js"></script>
+          <script async id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d=Uzdrf-4uM6V0a1xwQMUYedyMNGjRkibC9OBD7Qk1IG4"></script>
         </div>
-  <div id="visitor-map" class="vspace" aria-label="Visitor map">
-    <p id="visitor-map-status" role="status">Visitor map is currently unavailable.</p>
-    <div id="visitor-map-widget" style="width: 251px; max-width: 100%; opacity: 0;" inert>
-      <script src="./js/visitor-map.js"></script>
-      <script type="text/javascript" id="mmvst_globe"
-              src="https://mapmyvisitors.com/globe.js?d=Uzdrf-4uM6V0a1xwQMUYedyMNGjRkibC9OBD7Qk1IG4"></script>
-    </div>
-    <p><a id="visitor-statistics-link" href="https://mapmyvisitors.com/web/1c9ez"
-          target="_blank" rel="noopener noreferrer">View visitor statistics</a></p>
-  </div>
+        <p><a id="visitor-statistics-link" href="https://mapmyvisitors.com/web/1c9ez" target="_blank" rel="noopener noreferrer">View visitor statistics</a></p>
+      </div>
+    </section>
 
-        
-
-
-
-  <br>
-  <p align="center"><br>
-    <span class="STYLE6">
-      All rights reserved & Last update on Feb, 2022
-    </span>
-  </p>
-
-
+    <footer>
+      <p>© 2026 Kecheng Chen · Updated December 2026</p>
+    </footer>
+  </main>
 </body>
-
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-

@@ -1,0 +1,70 @@
+/* Compact academic layout inspired by https://www.cs.cityu.edu.hk/~shiqwang/ */
+:root {
+  color-scheme: light;
+  --text: #333333;
+  --heading: #2d65ad;
+  --link: #2455cf;
+  --rule: #e5e5e5;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #ffffff;
+  color: var(--text);
+  font-family: "Lato", Verdana, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+#layout-content { max-width: 912px; margin: 0 auto; padding: 12px 16px 24px; }
+a { color: var(--link); text-decoration: none; overflow-wrap: anywhere; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 2px solid var(--heading); outline-offset: 4px; }
+h1, h2 { color: var(--heading); font-weight: 400; line-height: 1.2; }
+h1 { font-size: 1.65rem; margin: 0 0 6px; }
+h2 { font-size: 1.28rem; border-top: 1px solid var(--rule); padding-top: 8px; margin: 20px 0 7px; }
+h3 { font-size: 1.0625rem; margin: 14px 0 7px; line-height: 1.3; }
+h4 { font-size: 1rem; font-weight: 400; margin: 0 0 3px; line-height: inherit; }
+p { margin: 0 0 7px; }
+ul { margin: 0 0 8px; padding-left: 26px; }
+li { margin-bottom: 4px; }
+strong { font-weight: 700; }
+.profile-intro { display: flex; align-items: flex-start; gap: 16px; }
+.portrait { display: block; width: 132px; height: auto; flex-shrink: 0; }
+.profile-details { min-width: 0; }
+.profile-details p { margin-bottom: 5px; }
+.research-summary { font-style: italic; }
+.profile-links { display: flex; flex-wrap: wrap; gap: 5px 10px; }
+.publication-note { color: #555; font-size: .9rem; }
+.publication { display: flex; align-items: center; gap: 12px; margin: 0 0 20px; }
+.publication-figure { display: block; flex: 0 0 168px; }
+.publication-figure img { display: block; width: 168px; height: auto; max-height: 145px; object-fit: contain; }
+.publication-body { min-width: 0; flex: 1; }
+.publication-body p { margin: 0 0 3px; }
+.publication-venue { font-style: italic; font-weight: 700; }
+.publication-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.recognition { color: #a52b32; }
+sup { line-height: 0; }
+#visitor-map { margin-top: 18px; font-size: .875rem; color: #555; }
+#visitor-map-widget[inert] { height: 0; overflow: hidden; }
+footer { margin-top: 20px; padding-top: 10px; border-top: 1px solid var(--rule); color: #555; font-size: .875rem; }
+.skip-link { position: absolute; top: -100px; left: 16px; padding: 8px 12px; background: white; z-index: 1; }
+.skip-link:focus { top: 8px; }
+@media (max-width: 640px) {
+  #layout-content { padding: 16px; }
+  .profile-intro { flex-direction: column; gap: 12px; }
+  .portrait { width: 120px; }
+  .publication { align-items: flex-start; }
+  .publication-figure { flex-basis: 108px; }
+  .publication-figure img { width: 108px; }
+}
+@media (max-width: 420px) {
+  .publication { flex-direction: column; gap: 8px; }
+  .publication-figure { flex-basis: auto; }
+  .publication-figure img { width: 168px; max-width: 100%; }
+}
+@media print {
+  #layout-content { max-width: none; padding: 0; }
+  #visitor-map, .skip-link { display: none; }
+  .publication { break-inside: avoid; }
+  h2, h3 { break-after: avoid; }
+}
