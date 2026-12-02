@@ -1,0 +1,14 @@
+.basketball-break { margin-top: 22px; overflow: hidden; border: 1px solid #dce6ef; border-radius: 12px; background: #f6faff; }
+.basketball-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 9px 15px 0; color: #526c84; font-size: .875rem; }
+.basketball-controls { display: flex; align-items: center; gap: 8px; }
+.basketball-controls[hidden] { display: none; }
+.basketball-controls button { min-height: 34px; padding: 4px 10px; border: 1px solid #ccdce9; border-radius: 6px; background: #fff; color: #335d83; font: inherit; cursor: pointer; }
+.basketball-controls button:hover { background: #eaf2f9; border-color: #87a8c6; }
+.basketball-controls button:focus-visible { outline: 2px solid #2d65ad; outline-offset: 3px; }
+.basketball-scene { display: block; width: 100%; height: auto; max-height: 260px; }
+@media (max-width: 480px) {
+  .basketball-toolbar { padding: 8px 10px 0; }
+  .basketball-controls button { min-height: 38px; padding-inline: 9px; }
+  .basketball-scene { min-height: 140px; }
+}
+@media print { .basketball-break { display: none; } }

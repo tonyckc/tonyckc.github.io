@@ -15,6 +15,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/academic.css">
+  <link rel="stylesheet" href="css/basketball.css">
+  <script src="js/basketball.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#biography">Skip to content</a>
@@ -35,6 +37,103 @@
         </div>
       </div>
     </header>
+
+    <section class="basketball-break" aria-label="Basketball break">
+      <div class="basketball-toolbar">
+        <span>Basketball break</span>
+        <div class="basketball-controls" hidden>
+          <button type="button" data-basketball-toggle aria-label="Pause basketball animation">Pause</button>
+          <button type="button" data-basketball-replay aria-label="Replay basketball animation">Replay</button>
+        </div>
+      </div>
+      <svg class="basketball-scene" viewBox="0 0 760 240" role="img" aria-labelledby="basketball-title basketball-desc">
+        <title id="basketball-title">Kecheng shoots for acceptance</title>
+        <desc id="basketball-desc">A cartoon Kecheng in a yellow shirt shoots a basketball from beyond the three-point line. The ball goes through the hoop, followed by a +3 and PAPER ACCEPTED celebration.</desc>
+        <defs>
+          <linearGradient id="court-wash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6faff"/><stop offset="1" stop-color="#eef5fb"/></linearGradient>
+          <linearGradient id="ball-wash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffbd58"/><stop offset="1" stop-color="#ed7a29"/></linearGradient>
+          <pattern id="court-dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".7" fill="#b7ccdf" opacity=".4"/></pattern>
+        </defs>
+        <rect width="760" height="240" fill="url(#court-wash)"/>
+        <rect width="760" height="240" fill="url(#court-dots)"/>
+        <g fill="none" stroke="#d1e0eb" stroke-width="1.5">
+          <path d="M36 214H724M457 213V169H686V213M510 169A39 28 0 0 1 588 169"/>
+          <path d="M276 213C276 111 378 102 470 102" stroke-dasharray="5 7"/>
+          <path d="M283 213H299M320 213H336"/>
+        </g>
+        <g fill="#6f879d" font-family="Lato, sans-serif" font-size="13"><text x="213" y="231">3-POINT LINE</text></g>
+        <ellipse data-player-shadow cx="150" cy="215" rx="35" ry="5" fill="#abc1d6" opacity=".3"/>
+        <ellipse cx="659" cy="215" rx="35" ry="5" fill="#abc1d6" opacity=".2"/>
+        <!-- Hoop and net stay in the same coordinate system as the ball. -->
+        <path d="M662 91V211M641 213H683" stroke="#617b95" stroke-width="7" stroke-linecap="round" fill="none"/>
+        <rect x="644" y="28" width="15" height="77" rx="4" fill="#fff" stroke="#476582" stroke-width="3"/>
+        <path d="M648 56V81" stroke="#ee8351" stroke-width="3" stroke-linecap="round"/>
+        <path d="M635 88H650" stroke="#476582" stroke-width="4"/>
+        <g data-basketball-net fill="none" stroke="#9ab0c5" stroke-width="1.6" stroke-linejoin="round">
+          <path d="M596 91L606 123H629L638 91M604 92L615 123M615 92L627 122M628 92L608 122M636 93L618 123M599 102H635M603 113H632"/>
+        </g>
+        <ellipse cx="617" cy="89" rx="23" ry="4" fill="none" stroke="#d26e32" stroke-width="3"/>
+        <!-- An original vector character based on the homepage portrait. -->
+        <g data-basketball-player transform="translate(150 212)" stroke="#293d52" stroke-linecap="round" stroke-linejoin="round">
+          <g data-player-legs>
+            <path data-leg-back d="M9-43L18-22 28-3" fill="none" stroke="#293d52" stroke-width="15"/>
+            <path data-leg-back-skin d="M9-43L18-22 28-3" fill="none" stroke="#dfad86" stroke-width="10"/>
+            <path data-leg-front d="M-10-43L-17-22-20-3" fill="none" stroke="#293d52" stroke-width="15"/>
+            <path data-leg-front-skin d="M-10-43L-17-22-20-3" fill="none" stroke="#edbc94" stroke-width="10"/>
+            <path d="M-27-6L-15-6-9 0Q-6 5-13 5H-32Q-35 0-27-6Z" fill="#fff" stroke-width="2.5"/>
+            <path d="M21-6H32L41 0Q45 5 38 5H19Q17 0 21-6Z" fill="#fff" stroke-width="2.5"/>
+            <path d="M-29 1H-15M23 1H36" stroke="#7a9ec0" stroke-width="2"/>
+          </g>
+          <path d="M-22-57H23L25-33 5-31 0-42-5-31-24-34Z" fill="#344f6c" stroke-width="2.5"/>
+          <path d="M-17-96Q0-103 18-96L26-59Q6-50-24-58Z" fill="#f5d776" stroke-width="2.5"/>
+          <path d="M-5-98Q0-88 7-98M-18-63Q2-58 20-64" fill="none" stroke="#cba747" stroke-width="2"/>
+          <text x="1" y="-70" text-anchor="middle" font-family="Lato, sans-serif" font-weight="700" font-size="15" fill="#344f6c" stroke="none">LBJ</text>
+          <g fill="none">
+            <path data-arm-back-outline d="M-17-91Q-27-66 28-78" stroke="#293d52" stroke-width="15"/>
+            <path data-arm-back d="M-17-91Q-27-66 28-78" stroke="#dfad86" stroke-width="10"/>
+          </g>
+          <path d="M-8-103V-96Q0-90 9-97V-107" fill="#e6b28c" stroke-width="2"/>
+          <ellipse cx="-21" cy="-120" rx="5" ry="7" fill="#eab58e" stroke-width="2"/>
+          <ellipse cx="22" cy="-120" rx="5" ry="7" fill="#eab58e" stroke-width="2"/>
+          <path d="M-22-130Q-23-154 0-153Q25-153 24-130L21-112Q15-99 2-99Q-14-100-21-114Z" fill="#f0c29e" stroke-width="2.5"/>
+          <path d="M-23-125L-27-139-23-150-17-148-15-158-6-154 3-161 9-154 18-156 26-146 26-128 21-120 18-137 10-141 4-136-4-141-10-135-16-137-20-122Z" fill="#253244" stroke-width="2"/>
+          <path d="M-13-126L-5-128M7-128L15-126" fill="none" stroke-width="2.2"/>
+          <ellipse cx="-9" cy="-121" rx="2.1" ry="2.9" fill="#26394e" stroke="none"/>
+          <ellipse cx="11" cy="-121" rx="2.1" ry="2.9" fill="#26394e" stroke="none"/>
+          <path d="M2-121L0-114 4-114" fill="none" stroke="#c28c69" stroke-width="1.6"/>
+          <path data-player-smile d="M-5-108Q2-104 10-110" fill="none" stroke="#885344" stroke-width="1.7"/>
+          <g fill="none">
+            <path data-arm-front-outline d="M18-91Q34-64 44-83" stroke="#293d52" stroke-width="15"/>
+            <path data-arm-front d="M18-91Q34-64 44-83" stroke="#efbe97" stroke-width="10"/>
+          </g>
+          <circle data-hand-front cx="44" cy="-83" r="6" fill="#efbe97" stroke-width="1.8"/>
+          <circle data-hand-back cx="28" cy="-78" r="5.5" fill="#dfad86" stroke-width="1.5"/>
+        </g>
+        <path data-ball-trail d="M199 44Q410-30 617 89" fill="none" stroke="#e6b564" stroke-width="2" stroke-dasharray="3 8" opacity="0"/>
+        <g data-basketball-ball transform="translate(617 105)">
+          <g data-ball-spin stroke="#9f4d25" stroke-width="1.4" fill="none">
+            <circle r="11" fill="url(#ball-wash)" stroke="#a8582c" stroke-width="1.8"/>
+            <path d="M-11 0H11M0-11V11M-8-8Q5 0-8 8M8-8Q-5 0 8 8"/>
+          </g>
+        </g>
+        <path d="M594 89Q617 96 640 89" fill="none" stroke="#e68543" stroke-width="3.5" stroke-linecap="round"/>
+        <g data-score-burst transform="translate(617 55)" font-family="Lato, sans-serif" text-anchor="middle">
+          <text y="0" fill="#28694f" font-size="30" font-weight="700">+3</text>
+          <text y="18" fill="#557866" font-size="12" letter-spacing="2">SWISH!</text>
+        </g>
+        <g data-acceptance transform="translate(398 148)">
+          <rect x="-137" y="-36" width="274" height="72" rx="14" fill="#dceee4" opacity=".65"/>
+          <rect x="-141" y="-41" width="282" height="72" rx="13" fill="#fff" stroke="#91b9a1" stroke-width="1.5"/>
+          <g transform="translate(-115 -18)" stroke="#3b7959" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M0 0H17L24 7V31H0Z" fill="#edf7ef"/>
+            <path d="M17 0V8H24M5 19L10 24 19 14"/>
+          </g>
+          <text x="21" y="-3" fill="#276346" text-anchor="middle" font-family="Lato, sans-serif" font-size="23" font-weight="700">PAPER ACCEPTED!</text>
+          <text x="21" y="17" fill="#62786a" text-anchor="middle" font-family="Lato, sans-serif" font-size="13">Nothing but net.</text>
+        </g>
+        <g data-basketball-confetti aria-hidden="true"></g>
+      </svg>
+    </section>
 
     <section id="biography" aria-labelledby="biography-heading">
       <h2 id="biography-heading">Biography</h2>

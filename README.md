@@ -4,6 +4,7 @@ Static HTML and CSS for <https://tonyckc.github.io/>. The layout follows the com
 
 - `index.html`: biography, publications, academic services, honors, and contact details.
 - `css/academic.css`: responsive layout and typography.
+- `css/basketball.css` and `js/basketball.js`: inline SVG basketball animation between the profile and biography. Includes pause/replay controls, reduced-motion support, and offscreen/background pausing.
 - `images/`: existing portrait and publication figures.
 - `js/visitor-map.js`: existing visitor-map loading and fallback behavior.
 
